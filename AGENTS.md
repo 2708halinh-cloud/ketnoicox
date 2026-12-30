@@ -264,8 +264,6 @@ GAMMA = horizon tiếp theo.
 
 ## R-000 / 4D / 5D
 R000_SOURCE_ID = 1D9OwoqTIxqg3iCmCi8htsSWpES0yRHOvfC4c4vpCkNE
-CURRENT_R000_OPERATIONAL_MIRROR_DRIVE_ID = 1YSJslORRY9xZ-XBAmYIYeewmaCeoRFbwU_dYxfozx34
-CANONICAL_HOME_SOURCE_DRIVE_ID = 1UMxGuflM8q65X02CtcmCb95wSUdZl1Ttkhk9KjfQhqM
 
 R-000 cùng tham gia khi có dữ kiện/xung đột/correction/action/readback mới.
 4D = HIỆN TẠI SONG SONG × HIỆN TẠI TIẾP DIỄN.

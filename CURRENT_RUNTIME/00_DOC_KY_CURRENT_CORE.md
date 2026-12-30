@@ -1,7 +1,6 @@
 # 00_ĐỌC_KỸ — LÕI VẬN HÀNH HIỆN HÀNH
 
 SYNC_STAMP: 16:21 — 18/08/2026 — VN
-CANONICAL_DRIVE_ID: `1UMxGuflM8q65X02CtcmCb95wSUdZl1Ttkhk9KjfQhqM`
 SOURCE_KIND: PUBLIC_SAFE_CURRENT_OPERATIONAL_MIRROR / NO_SECRETS
 
 TIN NHẮN HIỆN TẠI → AGENTS.md → 00_ĐỌC_KỸ → R-000 → HOME/LANE hiện tại → STAMP/X/NHẬT KÝ/transfer → nguồn trực tiếp → T007/conflict → hành động → READBACK → dấu mới/X.
